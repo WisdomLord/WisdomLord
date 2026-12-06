@@ -2,9 +2,9 @@
 <h1 align="center">Hey there 👋, I'm Mustafa </h1>
 <h3 align="center">IT, Management Information Systems</h3>
 
-- 🌱 I’m currently learning **Data Scine, Project Management**
+- 🌱 I’m currently working&learning **System Administrator, IT Support Specialist**
 
-- 💬 Ask me about **IT,Python**
+- 💬 Ask me about **Microsoft Entra ID, End User Support**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
