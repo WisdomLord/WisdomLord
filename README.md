@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./MG-Puzzle-Travel-Banner.jpg" alt="Puzzle Travel - IT | Management Information Systems - Mustafa Gültekin" width="100%" />
+  <img src="https://raw.githubusercontent.com/WisdomLord/WisdomLord/main/banner.jpg" alt="Puzzle Travel - IT | Management Information Systems - Mustafa Gültekin" width="100%" />
 </p>
 
 <h1 align="center">Hey there 👋, I'm Mustafa</h1>
@@ -58,5 +58,5 @@
 ### 📊 GitHub Streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=wisdomlord&" alt="wisdomlord streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=wisdomlord&theme=dark&hide_border=true" alt="wisdomlord streak" />
 </p>
